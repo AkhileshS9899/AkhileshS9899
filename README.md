@@ -30,7 +30,7 @@ class DataProfessional:
     def get_skills(self):
         return {
             "analytics": ["SQL", "Power BI", "Tableau", "Excel"],
-            "data_science": ["Python", "Machine Learning", "Deep Learning"],
+            "data_science": ["Python", "Machine Learning", "Deep Learning", "NLP"],
             "engineering": ["Problem Solving", "Process Optimization"]
         }
 ```
@@ -136,7 +136,7 @@ class DataProfessional:
 
 **Advanced Topics**
 - 🔹 Time Series Forecasting
-- 🔹 NLP Fundamentals
+- 🔹 NLP & Sentiment Analysis
 - 🔹 Ensemble Methods
 - 🔹 Deep Learning Basics
 - 🔹 Model Interpretation (SHAP)
@@ -189,129 +189,87 @@ class DataProfessional:
 <tr>
 <td width="50%">
 
-#### 🏪 Retail Sales Dashboard
+#### 🚴 Adventure Works Cycles Analytics
+**Tools:** Power BI, SQL, DAX  
+**Objective:** Comprehensive business intelligence dashboard for cycle manufacturing company  
+
+**Key Features:**
+- Sales performance tracking across regions
+- Product category profitability analysis
+- Customer demographics insights
+- Inventory turnover metrics
+- Executive KPI dashboard
+
+**Impact:** Enabled data-driven decision making with real-time business metrics
+
+[View Project →](https://github.com/yourusername/Adventure-Works-Cycles)
+
+</td>
+<td width="50%">
+
+#### 🏨 Shodew Hotels Analytics
 **Tools:** Power BI, SQL, Excel  
-**Objective:** Track sales performance across regions and products  
+**Objective:** Hotel chain performance analytics and revenue optimization  
 
 **Key Features:**
-- Interactive KPI cards for revenue & profit
-- Time-series trend analysis
-- Regional performance comparisons
-- Product category insights
+- Occupancy rate analysis
+- Revenue per available room (RevPAR)
+- Booking trends and seasonality
+- Customer satisfaction metrics
+- Property-wise comparison dashboard
 
-**Impact:** Identified underperforming regions, leading to targeted marketing strategies
+**Impact:** Identified revenue optimization opportunities and booking patterns
 
-</td>
-<td width="50%">
-
-#### 📈 Financial Data Analysis
-**Tools:** Tableau, SQL, Python  
-**Objective:** Analyze investment portfolio performance  
-
-**Key Features:**
-- Stock price trend visualization
-- Risk-return analysis
-- Portfolio diversification metrics
-- Automated reporting system
-
-**Impact:** Optimized portfolio allocation with 15% better returns
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 🚗 Customer Behavior Analysis
-**Tools:** Excel, SQL, Power BI  
-**Objective:** Understand customer purchasing patterns  
-
-**Key Features:**
-- Cohort analysis
-- RFM segmentation
-- Purchase frequency trends
-- Customer lifetime value
-
-**Impact:** Improved customer retention by 22% through targeted campaigns
-
-</td>
-<td width="50%">
-
-#### 💼 HR Analytics Dashboard
-**Tools:** Power BI, Excel, SQL  
-**Objective:** Monitor workforce metrics and attrition  
-
-**Key Features:**
-- Headcount trends
-- Attrition analysis by department
-- Diversity metrics
-- Performance distribution
-
-**Impact:** Reduced attrition by identifying key risk factors
+[View Project →](https://github.com/yourusername/Shodew-Hotels-Analytics)
 
 </td>
 </tr>
 </table>
 
-### 🤖 Data Science Projects
+### 🤖 Data Science & Machine Learning Projects
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🎯 Customer Churn Prediction
-**Tech:** Python, scikit-learn, XGBoost  
-**ML Model:** Gradient Boosting Classifier  
+#### 💬 Text Sentiment Analysis using NLP
+**Tech:** Python, NLTK, scikit-learn, TensorFlow  
+**ML Model:** NLP-based Classification  
 
 **Approach:**
-- Feature engineering from customer data
-- Handled class imbalance with SMOTE
-- Model comparison (LR, RF, XGBoost)
+- Text preprocessing (tokenization, lemmatization)
+- Feature extraction using TF-IDF
+- Model comparison (Naive Bayes, LSTM)
+- Sentiment polarity classification
 
-**Results:** 87% F1-score, identified top churn indicators
+**Results:** Achieved high accuracy in classifying text sentiments across multiple categories
+
+**Key Techniques:**
+- Natural Language Processing
+- Text vectorization
+- Deep learning for sequence modeling
+
+[View Project →](https://github.com/yourusername/Text-Sentiment-Analysis)
 
 </td>
 <td width="50%">
 
-#### 🏠 House Price Prediction
-**Tech:** Python, pandas, Linear Regression  
-**ML Model:** Ridge Regression with feature selection  
+#### 📈 Apple Stock Price Prediction
+**Tech:** Python, pandas, ARIMA, XGBoost  
+**ML Model:** Time Series Forecasting + Ensemble Methods  
 
-**Approach:**
-- EDA with correlation analysis
-- Polynomial features engineering
-- Cross-validation for model stability
+**Modeling Approach:**
+- **Data Preprocessing** – Handling missing values, normalizing stock prices, feature engineering (moving averages, volatility measures)
+- **EDA** – Identifying trends, seasonality, and price patterns
+- **Feature Engineering** – Incorporating S&P 500 trends, inflation rates, earnings reports
+- **Statistical Models** – ARIMA, SARIMA for trend-based forecasting
+- **Machine Learning** – XGBoost, Random Forest for pattern recognition
+- **Hyperparameter Tuning** – Grid Search & Cross-Validation
+- **Deployment** – Flask/Streamlit web app for interactive predictions
 
-**Results:** R² = 0.89, <10% MAPE on test set
+**Results:** Robust forecasting model with strong predictive accuracy
 
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 🛒 Market Basket Analysis
-**Tech:** Python, Apriori Algorithm  
-**ML Model:** Association Rule Mining  
-
-**Approach:**
-- Transaction data preprocessing
-- Frequent itemset generation
-- Lift-based rule ranking
-
-**Results:** Discovered 50+ actionable product associations
-
-</td>
-<td width="50%">
-
-#### 👥 Customer Segmentation
-**Tech:** Python, K-Means, PCA  
-**ML Model:** K-Means Clustering  
-
-**Approach:**
-- Dimensionality reduction with PCA
-- Elbow method for optimal K
-- Silhouette score validation
-
-**Results:** 5 distinct customer segments for targeted marketing
+[View Project →](https://github.com/yourusername/Apple-Stock-Prediction)
 
 </td>
 </tr>
@@ -349,7 +307,7 @@ class DataProfessional:
 ```mermaid
 graph LR
     A[📚 Learning] --> B[Advanced ML Algorithms]
-    A --> C[Cloud Platforms - Google Cloude,AWS/Azure]
+    A --> C[Cloud Platforms - GCP/AWS/Azure]
     A --> D[Big Data Tools - Spark]
     E[🚀 Building] --> F[End-to-end ML Pipeline]
     E --> G[Interactive Dashboards]
@@ -357,7 +315,7 @@ graph LR
 ```
 
 - 🔭 Building production-ready ML models
-- 🌱 Learning cloud deployment (AWS/Azure)
+- 🌱 Learning cloud deployment (AWS/Azure/GCP)
 - 📊 Creating advanced Power BI dashboards
 - 💻 Contributing to open-source data projects
 - 📝 Writing technical blogs about data insights
@@ -386,7 +344,7 @@ I'm always excited to discuss data, collaborate on projects, or just chat about 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yourprofile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhilesh-shahapurkar9899)
 [![Email](https://img.shields.io/badge/Email-Drop_a_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:morningstar4272@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourportfolio.com)
@@ -434,6 +392,6 @@ Mechanical Engineering → Discovered Data → Excel & SQL → Power BI & Tablea
 
 **⭐ If you find my work interesting, consider starring my repositories!**
 
-*Last Updated: September 2025*
+*Last Updated: December 2025*
 
 </div>
